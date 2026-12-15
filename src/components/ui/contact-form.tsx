@@ -138,7 +138,7 @@ export default function ContactForm() {
       setIsError(true);
       toast.error("Failed to send message", {
         description:
-          "Please try again or email us directly at info@arrahah.com",
+          "Please try again or email us directly at afzalshahjee@yahoo.com",
       });
     }
   }
@@ -454,7 +454,7 @@ export default function ContactForm() {
           {isError && (
             <p className="font-albert-sans text-sm text-red-600">
               Something went wrong. Please try again or email us
-              directly at info@arrahah.com
+              directly at afzalshahjee@yahoo.com
             </p>
           )}
           <Button

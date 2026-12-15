@@ -56,7 +56,7 @@ const navItems: NavItem[] = [
       },
       {
         id: "vacation-sandylane",
-        displayText: "Trip to Sandy Lane",
+        displayText: "Trip to Sandy Lanes",
         path: "/sandylane",
       },
     ],

@@ -38,8 +38,8 @@ const turkeyConfig: TripTabsConfig = {
       "Any meals outside of included meals",
       "Personal Expenses",
       "Optional Tours",
-      "Any local transport outside of itinerary i.e. taxis etc.",
-      "Hot air Balloon ride in Cappadocia",
+      "Any local transport outside of itinerary e.g. taxis",
+      "Hot air balloon ride in Cappadocia",
     ],
   },
 };

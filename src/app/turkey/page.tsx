@@ -26,7 +26,7 @@ export default function Package() {
               <MapPin /> Turkey
             </div>
             <div className="flex flex-row gap-2">
-              <CalendarDays /> Oct 15, 2025 - Oct 24, 2025
+              <CalendarDays /> Aug 2, 2026 - Aug 12, 2026
             </div>
           </div>
           {/* <div className="w-full lg:w-fit flex flex-row gap-2 text-lg">
@@ -35,17 +35,17 @@ export default function Package() {
                     </div> */}
           <div className="self-start grid grid-cols-[1fr_2fr_1fr] grid-rows-1 lg:hidden w-full flex-row items-center justify-between gap-4 max-w-lg">
             <div className="flex flex-col gap-2 font-albert-sans text-lg">
-              <div className="whitespace-nowrap">Starting from</div>
+              <div className="whitespace-nowrap">Adult</div>
               <div className="text-2xl sm:text-3xl xl:text-4xl">
-                $2,900 CAD
+                $4,250 CAD
               </div>
               <div className="whitespace-nowrap">Per Person</div>
             </div>
             <div className="w-full border border-black -ml-3 h-0"></div>
             <div className="flex flex-col gap-2 font-albert-sans text-lg">
-              <div>To</div>
+              <div>Child (2-11)</div>
               <div className="text-2xl sm:text-3xl xl:text-4xl">
-                $3,900 CAD
+                $3,080 CAD
               </div>
               <div className="whitespace-nowrap">Per Person</div>
             </div>
@@ -64,17 +64,17 @@ export default function Package() {
             </div>
             <div className="hidden lg:flex w-full flex-row items-center justify-between gap-4 text-white max-w-xl">
               <div className="w-fit flex flex-col gap-2 font-albert-sans text-lg">
-                <div className="whitespace-nowrap">Starting from</div>
+                <div className="whitespace-nowrap">Adult</div>
                 <div className="text-2xl sm:text-3xl xl:text-4xl">
-                  $2,900 CAD
+                  $4,250 CAD
                 </div>
                 <div className="whitespace-nowrap">Per Person</div>
               </div>
               <div className="border border-white w-full h-0"></div>
               <div className="w-fit flex flex-col gap-2 font-albert-sans text-lg">
-                <div>To</div>
+                <div>Child (2-11)</div>
                 <div className="text-2xl sm:text-3xl xl:text-4xl">
-                  $3,900 CAD
+                  $3,080 CAD
                 </div>
                 <div className="whitespace-nowrap">Per Person</div>
               </div>

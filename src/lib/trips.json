@@ -6,8 +6,8 @@
     "tico_registration": "50027257",
     "iata_certified": true,
     "contact": {
-      "phones": ["647-233-8739", "289-683-8736"],
-      "email": "Toronto@amaax.com",
+      "phones": ["289-356-7862", "289-683-8736"],
+      "email": "afzalshahjee@yahoo.com",
       "phone_alt": "416-599-5200",
       "address": {
         "street": "2255 Dundas St",
@@ -73,8 +73,8 @@
         "Any meals outside of included meals",
         "Personal Expenses",
         "Optional Tours",
-        "Any local transport outside of itinerary i.e. taxis etc.",
-        "Hot air Balloon ride in Cappadocia"
+        "Any local transport outside of itinerary e.g. taxis",
+        "Hot air balloon ride in Cappadocia"
       ],
       "itinerary": [
         {
@@ -190,7 +190,7 @@
     {
       "id": "sandy-lane-2019",
       "image": "/sandy_lane.avif",
-      "title": "Sandy Lane Resort",
+      "title": "Sandy Lanes Resort",
       "description": "Lakeside cabins, peaceful nature, and cozy comfort just a few hours from the city.",
       "year": "2019"
     },
@@ -204,7 +204,7 @@
     {
       "id": "sandy-lane-2026",
       "image": "/sandy_lane.avif",
-      "title": "Sandy Lane Resort",
+      "title": "Sandy Lanes Resort",
       "description": "Return to lakeside serenity with halal-friendly amenities and family fun.",
       "year": "2026"
     },
