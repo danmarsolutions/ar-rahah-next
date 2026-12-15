@@ -41,7 +41,12 @@ export default function ContactUs() {
               />
             </div>
             <div className="font-semibold">Email:</div>
-            <div className="break-all">info@arrahah.com</div>
+            <a
+              href="mailto:afzalshahjee@yahoo.com"
+              className="break-all hover:underline"
+            >
+              afzalshahjee@yahoo.com
+            </a>
           </div>
           <div className="flex flex-col gap-3 p-4 sm:p-6 rounded-2xl bg-muted/50 border border-border/30 items-center sm:items-start w-fit mx-auto sm:mx-0">
             <div
@@ -54,7 +59,9 @@ export default function ContactUs() {
               />
             </div>
             <div className="font-semibold">Phone:</div>
-            <div>647-233-8739</div>
+            <a href="tel:+12893567862" className="hover:underline">
+              289-356-7862
+            </a>
           </div>
         </div>
       </Section>
@@ -64,7 +71,7 @@ export default function ContactUs() {
       {/* Contact Form */}
       <Section className="w-full flex flex-col items-center gap-10 md:gap-16 lg:gap-20 !px-6 sm:!px-8 md:!px-12 lg:!px-16 xl:!px-24 2xl:!px-32">
         <h2 className="font-inter-tight text-2xl sm:text-3xl lg:text-5xl font-semibold w-full text-center">
-          Or fill this form below to get inquired!
+          Send Us a Message
         </h2>
         <div className="w-full max-w-[900px]">
           <ContactForm />

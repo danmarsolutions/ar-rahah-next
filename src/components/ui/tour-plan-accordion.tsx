@@ -23,7 +23,7 @@ const tourPlan: TourPlanDay[] = [
     title: "Day 2 - Tracing the Roots of the Roman & Ottoman Empires",
     activities: [
       "Visit Tomb of Abu Ayyub Al-Ansari (ra)",
-      "Tour of Iznik (Nicea)",
+      "Tour of Iznik (Nicaea)",
       "Travel to Bursa",
     ],
   },
@@ -48,8 +48,8 @@ const tourPlan: TourPlanDay[] = [
     title: "Day 5 - Konya Sufi Experience & Journey to Cappadocia",
     activities: [
       "Explore the Mevlana Museum and learn about Rumi’s teachings",
-      "Attend a whirling Dervishes performance",
-      "Visit the Karatay Medrese and Ince Minaret Merese",
+      "Attend a whirling dervish performance",
+      "Visit the Karatay Medrese and Ince Minare Medrese",
       "Travel to Cappadocia",
     ],
   },
@@ -57,9 +57,9 @@ const tourPlan: TourPlanDay[] = [
     title: "Day 6 - Cappadocia Exploration: A Land of Wonders",
     activities: [
       "Optional: Hot Air Balloon Ride over the Cappadocia landscape",
-      "Visit Uchisar Castle for panoramic view of Cappadocia",
+      "Visit Uchisar Castle for panoramic views of Cappadocia",
       "Visit the Goreme Open-Air Museum",
-      "Wander through surreal Devren Valley and its unique rock formations.",
+      "Wander through surreal Devren Valley and its unique rock formations",
     ],
   },
   {
@@ -68,32 +68,32 @@ const tourPlan: TourPlanDay[] = [
     activities: [
       "Visit Anitkabir Mausoleum",
       "Explore the Museum of Anatolian Civilizations and its treasures from Ancient Anatolia",
-      "Learn about the diverse history of Turkey from Hittites to Ottoman.",
+      "Learn about the diverse history of Turkey from the Hittites to the Ottomans",
     ],
   },
   {
     title:
       "Day 8 – Ankara to Istanbul: The Heart of the Ottoman Empire",
     activities: [
-      "Visit the Sulemaniye Mosque and Ottoman Complex.",
-      "Explore the Grand Bazaar for last-minute shipping & souvenirs.",
-      "Experience the blend of ancient history and modern Istanbul life.",
+      "Visit the Suleymaniye Mosque and Ottoman Complex",
+      "Explore the Grand Bazaar for last-minute shopping & souvenirs",
+      "Experience the blend of ancient history and modern Istanbul life",
     ],
   },
   {
     title: "Day 9 – Istanbul: Discovering the Ottoman Heritage",
     activities: [
-      "Explore the opulent Topkapi Palace and the Otoman Sultans residence.",
-      "Visit the Hagia Sopia Mosque and its historical significance.",
-      "Enjoy a Bosphorus Cruise for breathtaking views of Istanbul’s Skyline.",
+      "Explore the opulent Topkapi Palace and the Ottoman Sultans' residence",
+      "Visit the Hagia Sophia Mosque and its historical significance",
+      "Enjoy a Bosphorus Cruise for breathtaking views of Istanbul’s skyline",
     ],
   },
   {
     title:
       "Day 10 – Departure from Istanbul: Farewell to a Journey Through Time",
     activities: [
-      "Last moment for exploration or relaxation in Istanbul.",
-      "Departure from Turkey.",
+      "Final moments for exploration or relaxation in Istanbul",
+      "Departure from Turkey",
     ],
   },
 ];

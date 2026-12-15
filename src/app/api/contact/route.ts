@@ -3,6 +3,21 @@ import { NextResponse } from "next/server";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
+const CONTACT_RECIPIENT =
+  process.env.CONTACT_TO_EMAIL ?? "afzalshahjee@yahoo.com";
+const CONTACT_SENDER =
+  process.env.CONTACT_FROM_EMAIL ??
+  "Ar Rahah Contact Form <onboarding@resend.dev>";
+
+function escapeHtml(value: unknown): string {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 export async function POST(request: Request) {
   try {
     const data = await request.json();
@@ -20,13 +35,11 @@ export async function POST(request: Request) {
       data.tripInquiry ||
       "Not specified";
 
-    // NOTE: With onboarding@resend.dev, you can only send to your Resend account email
-    // To send to info@arrahah.com, you need to verify your domain in Resend dashboard
-    const { data: emailData, error } = await resend.emails.send({
-      from: "Ar Rahah Contact Form <onboarding@resend.dev>",
-      to: "danyal.afzal@danmarsolutions.ca", // TODO: Change to info@arrahah.com after domain verification
+    const { error } = await resend.emails.send({
+      from: CONTACT_SENDER,
+      to: CONTACT_RECIPIENT,
       replyTo: data.email,
-      subject: `New Inquiry: ${tripLabel} - ${data.fullName}`,
+      subject: `New Inquiry: ${tripLabel} - ${String(data.fullName ?? "").replace(/[\r\n]+/g, " ")}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
           <h2 style="color: #333; border-bottom: 2px solid #eee; padding-bottom: 10px;">
@@ -36,38 +49,38 @@ export async function POST(request: Request) {
           <table style="width: 100%; border-collapse: collapse;">
             <tr>
               <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-weight: bold; width: 40%;">Name:</td>
-              <td style="padding: 10px 0; border-bottom: 1px solid #eee;">${data.fullName}</td>
+              <td style="padding: 10px 0; border-bottom: 1px solid #eee;">${escapeHtml(data.fullName)}</td>
             </tr>
             <tr>
               <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-weight: bold;">Email:</td>
               <td style="padding: 10px 0; border-bottom: 1px solid #eee;">
-                <a href="mailto:${data.email}">${data.email}</a>
+                <a href="mailto:${escapeHtml(data.email)}">${escapeHtml(data.email)}</a>
               </td>
             </tr>
             <tr>
               <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-weight: bold;">Phone:</td>
-              <td style="padding: 10px 0; border-bottom: 1px solid #eee;">${data.dialCode} ${data.phoneNumber}</td>
+              <td style="padding: 10px 0; border-bottom: 1px solid #eee;">${escapeHtml(data.dialCode)} ${escapeHtml(data.phoneNumber)}</td>
             </tr>
             ${
               data.address
                 ? `
             <tr>
               <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-weight: bold;">Address:</td>
-              <td style="padding: 10px 0; border-bottom: 1px solid #eee;">${data.address}</td>
+              <td style="padding: 10px 0; border-bottom: 1px solid #eee;">${escapeHtml(data.address)}</td>
             </tr>
             `
                 : ""
             }
             <tr>
               <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-weight: bold;">Trip Inquiry:</td>
-              <td style="padding: 10px 0; border-bottom: 1px solid #eee;">${tripLabel}</td>
+              <td style="padding: 10px 0; border-bottom: 1px solid #eee;">${escapeHtml(tripLabel)}</td>
             </tr>
             ${
               data.bestTimeToContact
                 ? `
             <tr>
               <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-weight: bold;">Best Time to Contact:</td>
-              <td style="padding: 10px 0; border-bottom: 1px solid #eee;">${data.bestTimeToContact}</td>
+              <td style="padding: 10px 0; border-bottom: 1px solid #eee;">${escapeHtml(data.bestTimeToContact)}</td>
             </tr>
             `
                 : ""
@@ -83,7 +96,7 @@ export async function POST(request: Request) {
               ? `
           <div style="margin-top: 20px;">
             <h3 style="color: #333; margin-bottom: 10px;">Message:</h3>
-            <p style="background: #f9f9f9; padding: 15px; border-radius: 5px; white-space: pre-wrap;">${data.message}</p>
+            <p style="background: #f9f9f9; padding: 15px; border-radius: 5px; white-space: pre-wrap;">${escapeHtml(data.message)}</p>
           </div>
           `
               : ""
@@ -104,7 +117,6 @@ export async function POST(request: Request) {
       );
     }
 
-    console.log("Email sent successfully:", emailData);
     return NextResponse.json({ success: true });
   } catch (error) {
     console.error("API error:", error);

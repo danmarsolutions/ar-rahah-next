@@ -33,8 +33,9 @@ export default function Footer() {
           {/* Socials */}
           <div className="flex flex-row gap-4 text-lg">
             <a
-              href="https://www.instagram.com/ar.rahah?utm_source=ig_web_button_share_sheet&igsh=MXJ6MGVzbzBhd3Fidw=="
+              href="https://www.instagram.com/ar.rahah"
               target="_blank"
+              rel="noopener noreferrer"
               className="flex flex-row gap-2.5 items-center justify-between border border-white/20 rounded-full px-5 py-3 cursor-pointer hover:bg-white/10 transition-colors"
             >
               <FaInstagram className="size-5" />
@@ -43,6 +44,7 @@ export default function Footer() {
             <a
               href="https://www.facebook.com/arrahahtours/"
               target="_blank"
+              rel="noopener noreferrer"
               className="flex flex-row gap-2.5 items-center justify-between border border-white/20 rounded-full px-5 py-3 cursor-pointer hover:bg-white/10 transition-colors"
             >
               <FaFacebook className="size-5" />
